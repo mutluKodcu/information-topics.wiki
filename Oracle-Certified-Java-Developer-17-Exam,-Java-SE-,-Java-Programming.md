@@ -1,3 +1,4 @@
 
 # 1 Chapter : Building Blocks
-![1](![ch_1](https://github.com/mutluKodcu/information-topics/assets/90823621/993f9feb-cfb6-4f11-8493-1e06f6346d69))
+
+![1](https://github.com/mutluKodcu/information-topics/assets/90823621/650d3753-9b5c-4fe5-b0aa-ad2041353475)
