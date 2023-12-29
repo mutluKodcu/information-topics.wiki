@@ -234,7 +234,7 @@ Temel Git ve Github Bilgisi
 
 <b>Oracle Certified Java Developer 17 Exam, Java SE , Java Programming</b>
 -----------------------
-1. Chapter : <a href="https://github.com/mutluKodcu/information-topics/blob/main/saga%20pattern">Building Blocks</a>
+1. Chapter : <a href="https://github.com/mutluKodcu/information-topics/blob/main/ocp_certified_java_17">Building Blocks</a>
 
 <h1> Road Maps (#frontend )</h1>
 
@@ -271,3 +271,4 @@ Temel Git ve Github Bilgisi
 - Backend Proxy — Backend Entegrasyonu
 - MicroFrontend — Production Build
 - MicroFrontend Entegrasyonu
+- 
